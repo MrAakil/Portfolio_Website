@@ -145,7 +145,7 @@ export default function CommandPalette() {
       icon: <FileText className="w-4 h-4 text-accent" />,
       action: () => {
         closePalette();
-        window.open("#", "_blank"); // Replace with actual resume link
+        window.open("/Mohammed_Aakil_Resume.pdf", "_blank");
       }
     },
     {

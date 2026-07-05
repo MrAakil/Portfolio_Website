@@ -120,7 +120,8 @@ export default function Navbar() {
 
           {/* Resume Download button */}
           <a
-            href="#"
+            href="/Mohammed_Aakil_Resume.pdf"
+            download="Mohammed_Aakil_Resume.pdf"
             className="flex items-center gap-1.5 px-4 py-1.8 text-xs font-medium text-white bg-gradient-to-r from-primary to-accent hover:from-primary/95 hover:to-accent/95 rounded-full shadow-[0_0_20px_rgba(79,140,255,0.3)] hover:shadow-[0_0_25px_rgba(79,140,255,0.5)] transition-all duration-300 transform hover:scale-[1.02] border border-white/10"
           >
             <span>Resume</span>
@@ -169,7 +170,8 @@ export default function Navbar() {
           <div className="h-px bg-white/5 my-2" />
 
           <a
-            href="#"
+            href="/Mohammed_Aakil_Resume.pdf"
+            download="Mohammed_Aakil_Resume.pdf"
             className="flex items-center justify-center gap-2 py-3 text-sm font-semibold text-white bg-gradient-to-r from-primary to-accent rounded-xl"
           >
             <span>Download Resume</span>

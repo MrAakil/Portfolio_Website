@@ -133,7 +133,8 @@ export default function Hero() {
             </a>
 
             <a
-              href="#"
+              href="/Mohammed_Aakil_Resume.pdf"
+              download="Mohammed_Aakil_Resume.pdf"
               className="flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl border border-white/10 hover:border-primary/50 bg-white/5 hover:bg-white/10 text-sm font-semibold text-text-primary transition-all duration-300 transform hover:scale-[1.02]"
             >
               <span>Download Resume</span>
